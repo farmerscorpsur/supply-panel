@@ -1,5 +1,5 @@
-import { checkPassword, makeCookie, clearCookie, isSecure, loginBlocked, recordLogin } from '../../lib/auth.js';
-import { log } from '../../lib/db.js';
+import { checkPassword, makeCookie, clearCookie, isSecure, loginBlocked, recordLogin } from '../lib/auth.js';
+import { log } from '../lib/db.js';
 
 const json = (data, status = 200, extra = {}) => new Response(JSON.stringify(data), {
   status, headers: { 'Content-Type': 'application/json', 'Cache-Control': 'no-store', ...extra },

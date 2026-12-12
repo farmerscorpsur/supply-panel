@@ -49,6 +49,6 @@ Las tablas se crean solas en el primer uso. Al arrancar: Más → Caja → **+ M
 ## Desarrollo local
 
 ```
-npx wrangler pages dev public --d1 DB=local-db
+npx wrangler dev --local
 ```
 con un archivo `.dev.vars` (no se sube) que tenga `USERS` y `SESSION_SECRET`.

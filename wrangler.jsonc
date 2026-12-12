@@ -1,0 +1,14 @@
+{
+  "name": "supply-panel",
+  "main": "src/index.js",
+  "compatibility_date": "2026-06-01",
+  "assets": { "directory": "./public", "binding": "ASSETS" },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "supply-panel-db",
+      "database_id": "PEGAR_DATABASE_ID"
+    }
+  ],
+  "observability": { "enabled": true }
+}
