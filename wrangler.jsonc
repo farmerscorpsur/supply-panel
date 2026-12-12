@@ -7,7 +7,7 @@
     {
       "binding": "DB",
       "database_name": "supply-panel-db",
-      "database_id": "PEGAR_DATABASE_ID"
+      "database_id": "8b7d5a63-6d7a-4672-8185-4ad191fba2b9"
     }
   ],
   "observability": { "enabled": true }
